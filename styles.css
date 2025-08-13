@@ -1,0 +1,181 @@
+/* Color palette */
+:root {
+  --black: #000000a0;
+  --grey: #3636368a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  color: #ffffffc6;
+  background: url('background1.0.jpg') center/cover no-repeat;
+}
+
+.navbar {
+  background-color:#00000081;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fcebd5;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #ffffff95;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #ffda5e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links .active {
+  border-bottom: 2px solid var(--grey);
+}
+
+
+.hero-title {
+  font-size: 4.5rem;
+  color: #ffe0b3;
+  font-family: 'Pacifico', cursive;
+  letter-spacing: 2px;
+  text-align: center;
+  padding-bottom:0px;
+}
+
+
+.hero-subtitle {
+  font-size: 2.5rem;
+  color: #fcebd5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 0px;
+}
+
+
+/* Sections */
+section {
+  padding: 40px 5%;
+}
+
+h2 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.about-overlay {
+  background-color: rgba(41, 41, 41, 0.525);
+  padding: 10px 40px;
+  border-radius: 15px;
+
+}
+
+.about{
+    color: #ffffff;
+    text-align: justify;
+}
+
+.item-overlay {
+  background-color: rgba(41, 41, 41, 0.525);
+  padding: 10px 40px;
+  border-radius: 15px;
+}
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1.5fr));
+  gap: 30px;
+}
+
+.item-box {
+  background-color: #121212d2;
+  padding: 0px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item-box:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.item-box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.feedback-box {
+  background-color: #343434b2;
+  margin: 15px auto;
+  padding: 15px;
+  max-width: 600px;
+  border-left: 5px solid var(--black);
+  border-radius: 5px;
+  font-style: italic;
+}
+
+/* Contact Page */
+.contact-image {
+  background: url('delivery.jpeg') center/cover no-repeat;
+  color: #fff;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.contact-form button {
+  background-color: var(--black);
+  color:#fff;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact-form button:hover {
+  background-color: #7b320e;
+}
+
+/* Footer */
+footer {
+  background-color: var(--black);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
